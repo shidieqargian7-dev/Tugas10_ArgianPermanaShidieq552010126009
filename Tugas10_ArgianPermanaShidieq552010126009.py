@@ -1,4 +1,11 @@
 
+# ============================================
+# PROGRAM UTAMA: Sistem Nilai Mahasiswa
+# NAMA: Argian Permana Shidieq
+# NIM: 552010126009
+# ============================================
+
+# Import semua fungsi dari modul utils.py
 from utils import (
     input_data_mahasiswa,
     hitung_rata_rata,
@@ -7,6 +14,7 @@ from utils import (
     tampilkan_semua
 )
 
+# Fungsi utama: mengatur alur program (input, proses, output)
 def main():
     data_mahasiswa = []
     print("=== SISTEM NILAI MAHASISWA ===")
@@ -23,5 +31,6 @@ def main():
     print(f"\nNilai Tertinggi: {tertinggi['nama']} (Rata-rata: {hitung_rata_rata(tertinggi['nilai']):.2f})")
     print(f"Nilai Terendah : {terendah['nama']} (Rata-rata: {hitung_rata_rata(terendah['nilai']):.2f})")
 
+# Menjalankan fungsi main() jika file dijalankan langsung
 if __name__ == "__main__":
     main()
